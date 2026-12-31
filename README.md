@@ -45,9 +45,9 @@ Exploring **Quantum Computing** and building related tooling — check out my pr
 
 ### 🚀 Personal Projects
 
-- **[Bloch Sphere Simulator](https://github.com/bits-and-electrons/bloch-sphere-simulator)**: See how quantum logic gates move a single qubit's state. [Try it](https://bits-and-electrons.github.io/bloch-sphere-simulator/)
+- **[Bloch Sphere Simulator](https://github.com/bits-and-electrons/bloch-sphere-simulator)**: See how quantum logic gates move a single qubit's state. [Try it](https://bits-and-electrons.github.io/bloch-sphere-simulator/) <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/bloch-sphere-simulator-badge-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/bloch-sphere-simulator-badge-light.svg" alt="Stars and forks" align="absmiddle" /></picture>
 - **[Playground](https://github.com/bits-and-electrons/playground)**: A drag-and-drop, multi-qubit quantum circuit simulator that runs in your browser. [Try it](https://bits-and-electrons.github.io/playground/)
-- **[Tether](https://github.com/saich08/tether)**: A multi-platform SSH client with a built-in terminal and file explorer.
+- **[Tether](https://github.com/saich08/tether)**: A multi-platform SSH client with a built-in terminal and file explorer. <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/tether-badge-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/tether-badge-light.svg" alt="Latest release" align="absmiddle" /></picture>
 
 ---
 
@@ -94,12 +94,11 @@ Exploring **Quantum Computing** and building related tooling — check out my pr
     <th>🤖 <a href="https://github.com/saich08-agent-v1">saich08-agent-v1</a></th>
   </tr>
   <tr>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-card-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-card-light.svg" alt="saich08 total contributions and streaks" width="100%" /></picture></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-card-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-card-light.svg" alt="saich08-agent-v1 total contributions and streaks" width="100%" /></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-card-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-card-light.svg" alt="saich08 total contributions, merged pull requests and longest streak" width="100%" /></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-card-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-card-light.svg" alt="saich08-agent-v1 total contributions, merged pull requests and longest streak" width="100%" /></picture></td>
+  </tr>
+  <tr>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-chart-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-chart-light.svg" alt="saich08 contributions per week" width="100%" /></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-chart-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-chart-light.svg" alt="saich08-agent-v1 contributions per week" width="100%" /></picture></td>
   </tr>
 </table>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-chart-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-chart-light.svg" alt="saich08 contributions per week" width="100%" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-chart-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-chart-light.svg" alt="saich08-agent-v1 contributions per week" width="100%" /></picture>
-</p>
