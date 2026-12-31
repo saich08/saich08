@@ -1,0 +1,44 @@
+name: Profile stats
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-stats.yml
+      - .github/scripts/profile_stats.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Render SVGs
+        run: python3 .github/scripts/profile_stats.py "$RUNNER_TEMP/stats" saich08:blue saich08-agent-v1:green
+
+      # main only accepts pull requests, so the images live on their own branch.
+      # It holds a single generated commit that is replaced on every run.
+      - name: Publish to the profile-stats branch
+        run: |
+          cd "$RUNNER_TEMP/stats"
+          git init -q -b profile-stats
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "chore: update profile stats"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" profile-stats

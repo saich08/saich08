@@ -19,6 +19,8 @@ I work at [@Microsoft](https://github.com/microsoft) within the [@Azure](https:/
 - Driving **Azure Compute infrastructure** that underpins some of the world's largest AI infrastructure.
 - Partnering third-party cloud providers on **multi-billion-dollar AI infrastructure** for **OpenAI ChatGPT**, **Microsoft Copilot** and **Microsoft AI**.
 
+Outside of work, I build simple, affordable, and reliable tools where existing options fall short.
+
 <details>
 <summary><strong>📰 In the News</strong></summary>
 <br />
@@ -32,6 +34,14 @@ I work at [@Microsoft](https://github.com/microsoft) within the [@Azure](https:/
 | [Nscale](https://www.nscale.com/press-releases/nscale-microsoft-2025) | Nscale & Microsoft Partnership |
 
 </details>
+
+---
+
+### 🚀 Projects
+
+- **[Bloch Sphere Simulator](https://github.com/bits-and-electrons/bloch-sphere-simulator)**: See how quantum logic gates move a single qubit's state. [Try it](https://bits-and-electrons.github.io/bloch-sphere-simulator/)
+- **[Playground](https://github.com/bits-and-electrons/playground)**: A drag-and-drop, multi-qubit quantum circuit simulator that runs in your browser. [Try it](https://bits-and-electrons.github.io/playground/)
+- **[Tether](https://github.com/saich08/tether)**: A multi-platform SSH client with a built-in terminal and file explorer.
 
 ---
 
@@ -72,7 +82,7 @@ Exploring **Quantum Computing** and building related tooling — check out my pr
   <a href="https://github.com/saich08-agent-v1"><img src="https://img.shields.io/badge/Agent-saich08--agent--v1-2EA44F?style=flat-square&logo=githubcopilot&logoColor=white" alt="Agent" /></a>
 </p>
 
-[@saich08-agent-v1](https://github.com/saich08-agent-v1) is my dedicated machine account for AI coding agents. It works across my repositories with its own credentials, separate from my personal account.
+[@saich08-agent-v1](https://github.com/saich08-agent-v1) is my dedicated machine account for AI coding agent. It works across my repositories with its own credentials, separate from my personal account.
 
 ---
 
@@ -84,16 +94,12 @@ Exploring **Quantum Computing** and building related tooling — check out my pr
     <th>🤖 <a href="https://github.com/saich08-agent-v1">saich08-agent-v1</a></th>
   </tr>
   <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=saich08&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="saich08 GitHub stats" width="100%" /></td>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=saich08-agent-v1&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="saich08-agent-v1 GitHub stats" width="100%" /></td>
-  </tr>
-  <tr>
-    <td><img src="https://streak-stats.demolab.com/?user=saich08&theme=github-dark&hide_border=true" alt="saich08 GitHub streak" width="100%" /></td>
-    <td><img src="https://streak-stats.demolab.com/?user=saich08-agent-v1&theme=github-dark&hide_border=true" alt="saich08-agent-v1 GitHub streak" width="100%" /></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-card-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-card-light.svg" alt="saich08 total contributions and streaks" width="100%" /></picture></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-card-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-card-light.svg" alt="saich08-agent-v1 total contributions and streaks" width="100%" /></picture></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saich08&theme=github-compact&hide_border=true&area=true&color=58a6ff&line=58a6ff&point=ffffff&custom_title=saich08%20contributions" alt="saich08 contribution graph" width="100%" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saich08-agent-v1&theme=github-compact&hide_border=true&area=true&color=2ea44f&line=2ea44f&point=ffffff&custom_title=saich08-agent-v1%20contributions" alt="saich08-agent-v1 contribution graph" width="100%" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-chart-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-chart-light.svg" alt="saich08 contributions per week" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-chart-dark.svg" /><img src="https://raw.githubusercontent.com/saich08/saich08/profile-stats/saich08-agent-v1-chart-light.svg" alt="saich08-agent-v1 contributions per week" width="100%" /></picture>
 </p>
