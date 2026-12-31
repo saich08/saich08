@@ -37,7 +37,13 @@ Outside of work, I build simple, affordable, and reliable tools where existing o
 
 ---
 
-### 🚀 Projects
+### 🔬 Research Interests
+
+Exploring **Quantum Computing** and building related tooling — check out my projects at [bits-and-electrons](https://github.com/bits-and-electrons).
+
+---
+
+### 🚀 Personal Projects
 
 - **[Bloch Sphere Simulator](https://github.com/bits-and-electrons/bloch-sphere-simulator)**: See how quantum logic gates move a single qubit's state. [Try it](https://bits-and-electrons.github.io/bloch-sphere-simulator/)
 - **[Playground](https://github.com/bits-and-electrons/playground)**: A drag-and-drop, multi-qubit quantum circuit simulator that runs in your browser. [Try it](https://bits-and-electrons.github.io/playground/)
@@ -70,19 +76,13 @@ Outside of work, I build simple, affordable, and reliable tools where existing o
 
 ---
 
-### 🔬 Research Interests
-
-Exploring **Quantum Computing** and building related tooling — check out my projects at [bits-and-electrons](https://github.com/bits-and-electrons).
-
----
-
 ### 🤖 My Agent
 
 <p>
   <a href="https://github.com/saich08-agent-v1"><img src="https://img.shields.io/badge/Agent-saich08--agent--v1-2EA44F?style=flat-square&logo=githubcopilot&logoColor=white" alt="Agent" /></a>
 </p>
 
-[@saich08-agent-v1](https://github.com/saich08-agent-v1) is my dedicated machine account for AI coding agent. It works across my repositories with its own credentials, separate from my personal account.
+[@saich08-agent-v1](https://github.com/saich08-agent-v1) is my dedicated machine account for AI coding agents. It works across my repositories with its own credentials, separate from my personal account.
 
 ---
 
