@@ -29,7 +29,12 @@ jobs:
           persist-credentials: false
 
       - name: Render SVGs
-        run: python3 .github/scripts/profile_stats.py "$RUNNER_TEMP/stats" saich08:blue saich08-agent-v1:green
+        run: >-
+          python3 .github/scripts/profile_stats.py "$RUNNER_TEMP/stats"
+          saich08:blue
+          saich08-agent-v1:green
+          bits-and-electrons/bloch-sphere-simulator:stars
+          saich08/tether:release
 
       # main only accepts pull requests, so the images live on their own branch.
       # It holds a single generated commit that is replaced on every run.
